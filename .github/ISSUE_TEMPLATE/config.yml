@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 先查阅 OSM 官方文档（Wiki）
+    url: https://osm.55565576.xyz/
+    about: 部署教程、一键网络穿透、iOS 自签安装、照片库与功能说明请先查阅官方文档。
+  - name: 🔧 常见问题与故障排查
+    url: https://osm.55565576.xyz/zh/faq/troubleshooting.html
+    about: 播放卡顿、入库、Trakt 同步、PT 与升级常见问题排查指南。

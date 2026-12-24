@@ -1,0 +1,37 @@
+name: 功能建议 / 文档完善
+description: 提出新功能建议、体验改进想法或文档补充需求
+title: "[建议]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出改进建议！提交前可先查看 [功能一览](https://osm.55565576.xyz/zh/introduction/features.html) 确认是否已支持。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 所属模块
+      options:
+        - 媒体库与整理
+        - 播放与多端客户端（Web / iOS / TV）
+        - 网络穿透与部署运维
+        - 订阅 / 内置 PT / 共享池
+        - 音乐库 / 照片库
+        - 官方文档 / Wiki
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景与痛点
+      description: 描述你希望解决的具体场景或问题
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的实现方式或效果
+      description: 简述你的想法或参考方案
+    validations:
+      required: true

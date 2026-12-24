@@ -1,0 +1,26 @@
+{
+  "name": "osm-wiki",
+  "version": "1.0.0",
+  "description": "OneStop Media (OSM) Official Documentation & Wiki",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hbq0405/osm.git"
+  },
+  "keywords": ["onestop-media", "osm", "wiki", "documentation"],
+  "author": "OneStop Media",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/hbq0405/osm/issues"
+  },
+  "homepage": "https://osm.55565576.xyz/",
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.26"
+  }
+}

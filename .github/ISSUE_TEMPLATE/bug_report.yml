@@ -1,0 +1,50 @@
+name: Bug 反馈
+description: 反馈 OneStop Media（OSM）服务端、网页端、iOS/iPadOS 或 Android TV 使用中的异常
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先查阅 [官方文档](https://osm.55565576.xyz/) 与 [故障排查指南](https://osm.55565576.xyz/zh/faq/troubleshooting.html)。
+        ⚠️ **安全提醒**：请务必对日志脱敏，切勿上传 Cookie、密码、API Key、Token、私有域名密钥或数据库备份。
+  - type: input
+    id: version
+    attributes:
+      label: OSM 版本与部署环境
+      description: 例如：hbq0405/osm:latest（日期或版本号）、Unraid / 群晖 / Debian Docker Compose
+      placeholder: "例如：OSM v1.0.55 / Unraid Docker"
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: 涉及端 / 模块
+      options:
+        - 服务端 / 管理后台
+        - 网页客户端（Web）
+        - iOS / iPadOS 客户端
+        - Android TV 客户端
+        - 网络穿透 / Cloudflare 重定向
+        - 内置 PT / 订阅 / 共享池
+        - 照片库 / 音乐库
+        - 官方文档错误
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      description: 请描述期望结果、实际结果及复现步骤
+      placeholder: |
+        1. 打开 ...
+        2. 点击 ...
+        3. 实际出现 ...（期望 ...）
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 脱敏日志或截图（可选）
+      description: 请贴出关键报错或任务日志片段，并隐藏敏感凭据
+      render: text
