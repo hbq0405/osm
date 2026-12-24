@@ -59,6 +59,7 @@ docker compose logs --tail=100 osm
 - 观看记录联通：[配置 Trakt 同步与推荐](/zh/guide/trakt)。
 - 下载与追更：[共享资源中心](/zh/guide/shared-resource)、[订阅中心](/zh/guide/subscribe-assistant)。
 - 兼容播放：[内网缓存与转码](/zh/guide/playback-cache)。
-- 观看与听歌体验：[字幕翻译](/zh/guide/subtitles)、[弹幕](/zh/guide/danmaku)、[音乐与 MV](/zh/guide/music)。
+- 观看与听歌体验：[字幕翻译](/zh/guide/subtitles)、[弹幕](/zh/guide/danmaku)、[音乐与 MV](/zh/guide/music)、[照片库与 AI 整理](/zh/guide/photos)。
+- 社区交流与问题反馈：加入 [Telegram 交流群](https://t.me/+jd5Y1Loi4bs4MzA1) 交流使用经验，或在 [GitHub Issues](https://github.com/hbq0405/osm/issues) 提交 Bug 与功能建议。
 
 请勿让旧版 ETK/ETKN 容器与 OSM 同时操作同一个数据库或同一个待整理目录。

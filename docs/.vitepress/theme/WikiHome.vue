@@ -85,6 +85,6 @@ const highlights = [
         <li><span>03</span><div><h3>换个屏幕，接着看</h3><p>网页、iOS / iPadOS 与 TV 浏览媒体库，按账号记录进度并同步至 Trakt。</p><a :href="withBase(guideLink('web-client'))">了解多端播放 →</a></div></li>
       </ol>
     </section>
-    <section class="home-help"><div><p class="eyebrow">文档，也要跟得上版本</p><h2>少一点摸索，多一点开箱即用。</h2><p>已更新至 OneStop Media（OSM）版本，软件全功能永久免费、无捐赠与卡密限制，内容核对日期：2026 年 12 月 24 日。支持从 ETKN 原地平滑升级，功能入口以安装版本和用户权限模板为准。</p></div><a class="wiki-button primary" :href="withBase('/zh/guide/')">进入使用教程 <span aria-hidden="true">→</span></a></section>
+    <section class="home-help"><div><p class="eyebrow">文档，也要跟得上版本</p><h2>少一点摸索，多一点开箱即用。</h2><p>已更新至 OneStop Media（OSM）版本，软件全功能永久免费、无捐赠与卡密限制，内容核对日期：2026 年 12 月 24 日。支持从 ETKN 原地平滑升级，功能入口以安装版本和用户权限模板为准。</p></div><div class="home-help-actions"><a class="wiki-button primary" :href="withBase('/zh/guide/')">进入使用教程 <span aria-hidden="true">→</span></a><a class="wiki-button" href="https://t.me/+jd5Y1Loi4bs4MzA1" target="_blank" rel="noopener noreferrer">加入 Telegram 群组 <span aria-hidden="true">↗</span></a></div></section>
   </div>
 </template>

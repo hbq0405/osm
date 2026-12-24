@@ -1,10 +1,14 @@
 # OneStop Media（OSM）官方文档与反馈中心
 
+[![中文文档](https://img.shields.io/badge/Wiki-中文文档-brightgreen)](https://osm.55565576.xyz/zh/)
+[![Telegram](https://img.shields.io/badge/Telegram-加入群组-2CA5E0?logo=telegram&logoColor=white)](https://t.me/+jd5Y1Loi4bs4MzA1)
+
 **OneStop Media（OSM）** 是一站式家庭影院系统——从收片、追更、整理入库，到多端观影、听歌与照片管理，将完整影音流程连成一体。
 
 > **软件一站式全功能永久免费**：无 Plus/Pro 捐赠门槛、无授权卡密限制、无媒体库数量上限，拉取公开 Docker 镜像即可开箱使用全部核心软件能力。
 
 - **官方文档站**：[https://osm.55565576.xyz/](https://osm.55565576.xyz/)
+- **Telegram 交流群**：[加入官方群组](https://t.me/+jd5Y1Loi4bs4MzA1)
 - **问题反馈与功能建议**：[GitHub Issues](https://github.com/hbq0405/osm/issues)
 - **Docker 公开镜像**：`hbq0405/osm:latest`（支持从 ETKN 原地平滑升级）
 
@@ -28,7 +32,7 @@
 
 ## 反馈规范
 
-提交 Issue 前建议先检索 [官方文档](https://osm.55565576.xyz/zh/guide/) 与 [常见问题与故障排查](https://osm.55565576.xyz/zh/faq/troubleshooting.html)。
+日常使用交流与问题讨论欢迎加入 [Telegram 交流群](https://t.me/+jd5Y1Loi4bs4MzA1)；提交 Bug 或功能建议请前往 [GitHub Issues](https://github.com/hbq0405/osm/issues)，提交前建议先检索 [官方文档](https://osm.55565576.xyz/zh/guide/) 与 [常见问题与故障排查](https://osm.55565576.xyz/zh/faq/troubleshooting.html)。
 
 反馈 Bug 时请提供：
 - OSM 版本号与运行方式（Docker / 宿主机系统）

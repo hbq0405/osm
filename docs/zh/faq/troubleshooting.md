@@ -118,6 +118,8 @@ RSS 拉取超时在“RSS 与选种策略”统一设置，默认 30 秒、范�
 
 ## 反馈时提供什么
 
-提供影片与版本、客户端、时间、期望与实际结果，以及对应根任务的脱敏日志或播放记录。不要发送 Cookie、密码、Token、带认证的直链或数据库备份。
+遇到文档未覆盖的问题时，可加入 [Telegram 交流群](https://t.me/+jd5Y1Loi4bs4MzA1) 讨论，或直接在 [GitHub Issues](https://github.com/hbq0405/osm/issues) 提交反馈。
+
+反馈时请提供影片与版本、客户端、时间、期望与实际结果，以及对应根任务的脱敏日志或播放记录。不要发送 Cookie、密码、Token、带认证的直链或数据库备份。
 
 继续：[任务中心](/zh/guide/scheduler) · [播放中心](/zh/guide/playback) · [Trakt 同步与推荐](/zh/guide/trakt) · [全部教程](/zh/guide/)。
