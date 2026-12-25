@@ -60,5 +60,6 @@ RSS、下载进度、流预检、入库衔接和辅种巡检由内置 PT 运行�
 - 给出问题、证据和人工处理步骤。
 - 不执行任意 SQL、Shell 或 Docker 命令。
 - 不修改数据库、配置、媒体和任务。
+- **一键提交脱敏 GitHub Issue**：排查结果栏提供「一键提交 Issue」与「复制脱敏报告」按钮（疑似软件 Bug 时会自动高亮提示），自动附带脱敏后的 OSM 版本、最新数据库迁移号、AI 排查结论与关键日志并指向 [`hbq0405/osm`](https://github.com/hbq0405/osm/issues)，不含 Cookie、API Key、密码或 `pick_code`。外部 AI 助手也可通过 MCP 工具 `osm_prepare_issue_draft` 生成同等脱敏草稿，详见 [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)。
 
 AI 建议是辅助排查，遇到删除、重试和历史数据修复时仍需人工确认。

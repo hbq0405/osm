@@ -24,7 +24,7 @@ export const categories = [
     ['智能追剧', 'watchlist', '缺集 完结 片头 片尾'],
     ['演员订阅', 'actor-subscriptions', '人物 参演 作品'],
     ['115 网盘与整理', 'p115', '授权 Cookie OpenAPI STRM 分享入库'],
-    ['洗版功能', 'washing', '优先级 版本 替换 质量']
+    ['洗版功能', 'washing', '优先级 版本 替换 质量 锁版 官站 来源站']
   ] },
   { title: '管理媒体库', note: '有序归档，轻松查找', items: [
     ['媒体库、分组与分面', 'media-management', '原生 分组 封面 题材 年份 演员 编辑 BIF 缩略图 缺图'],
@@ -33,6 +33,7 @@ export const categories = [
     ['整理记录', 'organize-records', '纠错 重组 识别 未识别']
   ] },
   { title: '自动化与维护', note: '让日常流程自己运转', items: [
+    ['AI 接入与一键迁移（MCP）', 'ai-agent-mcp', 'AI Agent MCP Token 一键迁移 MoviePilot Emby 排障 运维 审计 Cindy Claude Cursor OpenClaw Codex Issue'],
     ['Web 控制台', 'web-ui', '后台 菜单 管理 个人中心'],
     ['任务与调度', 'scheduler', '日志 CRON 定时 重试 智能排查 Trakt'],
     ['实时监控', 'monitor', '目录 扫描 自动'],

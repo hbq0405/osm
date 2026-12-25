@@ -23,6 +23,7 @@ OSM 由 ETKN（ETKvNext）完整演进而来，沿用成熟的 Vue 前端与 Pos
 ## 按需启用
 
 - [网络穿透（一键 CF 307 重定向）](/zh/guide/network-traversal)：无 IPv4 公网用户的刚需功能，一键部署 Cloudflare 307 重定向与自动 HTTPS 证书续期，外出用固定域名直连家中片库，同时支持企微固定回调与多下载器自动打洞。
+- [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)：原生 Streamable HTTP MCP 与等价 REST 接口，通过分权 Agent Token 让外部 AI 助手（Cindy / Claude Code / Cursor / OpenClaw / Codex）安全完成 MoviePilot + Emby 一键迁移、日志排障、PT 调优与日常维护。
 - [内置 PT](/zh/guide/pt)：站点搜索、CookieCloud、RSS、下载器、本地/115 入库与自动辅种。
 - 免自建应用的 Trakt 一键绑定、播放自动同步、双向全量历史与推荐导入。
 - 内网自动缓存与官方客户端转码（内置 FFmpeg 9.1 与硬件加速支持）。
@@ -45,6 +46,6 @@ PostgreSQL 保存媒体、配置、用户与任务；`/config` 和实际媒体�
 
 本站由公开文档与反馈仓库 [`hbq0405/osm`](https://github.com/hbq0405/osm) 托管，内容面向 **OneStop Media（OSM）**。OSM 主程序源码仓库为私有，阅读文档、提交反馈与拉取公开镜像均不需要源码访问权限。
 
-本轮主要功能按 2026 年 12 月 24 日的 OSM 实现核对（含全功能永久免费开放、原生 iOS / iPadOS 客户端自签版、内置 PT、Trakt 同步、音乐与 MV 及共享池 O币互助等当前能力）。实际入口受安装版本、用户权限模板、外部来源可用性和客户端能力影响；示例端口不能覆盖已有保存配置。
+本轮主要功能按 2026 年 12 月 25 日的 OSM 实现核对（含全功能永久免费开放、原生 MCP / Agent 接入与一键迁移、分集洗版锁版联动锁官站、原生 iOS / iPadOS 客户端自签版、内置 PT、Trakt 同步、音乐与 MV 及共享池 O币互助等当前能力）。实际入口受安装版本、用户权限模板、外部来源可用性和客户端能力影响；示例端口不能覆盖已有保存配置。
 
 开始使用：[快速开始](/zh/guide/quick-start) · [Docker 部署与升级](/zh/guide/docker) · [全部教程](/zh/guide/)。

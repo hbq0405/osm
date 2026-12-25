@@ -16,9 +16,10 @@ OSM 内置公共 Trakt 应用标识与共享 OAuth 中转回调，普通部署�
 
 完整配置与高级自建应用说明见 [Trakt 同步与推荐](/zh/guide/trakt)。
 
-## AI
+## AI 服务与 AI 接入（MCP / Agent）
 
-AI 可用于标题和简介翻译、分集简介、人物角色、字幕文本翻译、文件名辅助识别以及只读智能排查。AI 暂时不可用时，核心整理会保留原始数据，不会因为 AI 失败而整条任务失效。
+- **设置 › 账号与连接 › AI 服务**（OSM 调外部大模型）：配置大模型 API Key 后，可用于标题和简介翻译、分集简介、人物角色、字幕文本翻译、文件名辅助识别以及任务中心只读智能排查。AI 暂时不可用时，核心整理会保留原始数据，不会因为 AI 失败而整条任务失效。
+- **设置 › AI 接入与一键迁移**（外部 AI 助手连进 OSM）：由 OSM 颁发分权 Agent Token，面向 Cindy、Claude Code、Cursor、OpenClaw、Codex 等外部 AI 助手开放原生 Streamable HTTP MCP（`/api/mcp`）与等价 REST 接口，用于 MoviePilot + Emby 一键迁移、日志排障与日常运维。详见 [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)。
 
 ## Telegram Bot
 

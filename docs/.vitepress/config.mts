@@ -66,6 +66,7 @@ export default defineConfig({
           { text: '整理记录', link: '/zh/guide/organize-records' }
         ] },
         { text: '05 · 自动化与维护', collapsed: true, items: [
+          { text: 'AI 接入与一键迁移（MCP）', link: '/zh/guide/ai-agent-mcp' },
           { text: 'Web 控制台', link: '/zh/guide/web-ui' },
           { text: '任务与调度', link: '/zh/guide/scheduler' },
           { text: '实时监控', link: '/zh/guide/monitor' },

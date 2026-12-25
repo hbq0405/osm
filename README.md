@@ -16,6 +16,7 @@
 
 - **全功能永久免费开放**：内置媒体服务、虚拟媒体库、个人推荐、内置 PT 引擎、Trakt 同步、AI 字幕翻译、弹幕、音乐与 MV、照片库 AI 整理等核心软件功能全部免费使用。
 - **一键网络穿透（无 IPv4 公网刚需）**：内置网络穿透引擎，一键部署 Cloudflare 307 重定向与自动 HTTPS 证书续期，支持固定外网域名直连、企微固定回调与多下载器自动打洞，详见 [网络穿透与 Cloudflare 令牌](https://osm.55565576.xyz/zh/guide/network-traversal.html)。
+- **AI 接入与一键迁移（MCP / Agent）**：内置原生 Streamable HTTP MCP（`/api/mcp`）与等价 REST 接口，通过分权 Agent Token 让 Cindy、Claude Code、Cursor、OpenClaw、Codex 等外部 AI 助手安全执行 MoviePilot + Emby 一键迁移、故障排查与日常运维，默认预演、全链路脱敏且全程审计可追溯，详见 [AI 接入与一键迁移（MCP / Agent）](https://osm.55565576.xyz/zh/guide/ai-agent-mcp.html)。
 - **多端原生观影与聆听**：
   - **网页客户端**：浏览器直达海报墙、文件夹连播、内网缓存与转码、音乐与 MV、照片库浏览。
   - **iOS / iPadOS 原生客户端（当前需自签安装）**：iPhone / iPad 双端原生 SwiftUI 适配，支持硬解 HDR/杜比视界、蓝光 ISO、ASS/PGS 字幕、AI 实时翻译、弹幕与画中画，详见 [iOS / iPadOS 客户端指南](https://osm.55565576.xyz/zh/guide/ios-client.html)（[未签名 `.ipa` 发行页](https://github.com/hbq0405/osm-ios/releases/latest)）。

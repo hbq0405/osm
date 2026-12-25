@@ -73,6 +73,14 @@ const highlights = [
         </div>
         <span class="wiki-button primary featured-cta">一键配置网络穿透 <span aria-hidden="true">↗</span></span>
       </a>
+      <a class="highlight-featured" :href="withBase(guideLink('ai-agent-mcp'))">
+        <div class="featured-copy">
+          <p class="featured-badge"><span class="status-dot" />新能力 · MCP / AGENT · 一键迁移与 AI 运维</p>
+          <h3>原生接入外部 AI 助手，3 步完成 MoviePilot + Emby 一键迁移与日常排障。</h3>
+          <p>支持 Cindy、Claude Code、Cursor、OpenClaw、Codex 等客户端通过 Streamable HTTP MCP 或等价 REST 安全连入 OSM，提供 15 个分权工具。写操作默认先预演差异、全链路脱敏零明文凭据回吐、全程审计可追溯，并支持任务中心一键提交脱敏 GitHub Issue。</p>
+        </div>
+        <span class="wiki-button primary featured-cta">了解 AI 接入与迁移 <span aria-hidden="true">↗</span></span>
+      </a>
       <div class="highlight-grid">
         <a v-for="item in highlights" :key="item[0]" class="highlight-card" :href="withBase(guideLink(item[3]))"><span class="eyebrow">{{ item[0] }}</span><h3>{{ item[1] }}</h3><p>{{ item[2] }}</p><span class="highlight-arrow" aria-hidden="true">↗</span></a>
       </div>
@@ -85,6 +93,6 @@ const highlights = [
         <li><span>03</span><div><h3>换个屏幕，接着看</h3><p>网页、iOS / iPadOS 与 TV 浏览媒体库，按账号记录进度并同步至 Trakt。</p><a :href="withBase(guideLink('web-client'))">了解多端播放 →</a></div></li>
       </ol>
     </section>
-    <section class="home-help"><div><p class="eyebrow">文档，也要跟得上版本</p><h2>少一点摸索，多一点开箱即用。</h2><p>已更新至 OneStop Media（OSM）版本，软件全功能永久免费、无捐赠与卡密限制，内容核对日期：2026 年 12 月 24 日。支持从 ETKN 原地平滑升级，功能入口以安装版本和用户权限模板为准。</p></div><div class="home-help-actions"><a class="wiki-button primary" :href="withBase('/zh/guide/')">进入使用教程 <span aria-hidden="true">→</span></a><a class="wiki-button" href="https://t.me/+jd5Y1Loi4bs4MzA1" target="_blank" rel="noopener noreferrer">加入 Telegram 群组 <span aria-hidden="true">↗</span></a></div></section>
+    <section class="home-help"><div><p class="eyebrow">文档，也要跟得上版本</p><h2>少一点摸索，多一点开箱即用。</h2><p>已更新至 OneStop Media（OSM）版本，软件全功能永久免费、无捐赠与卡密限制，内容核对日期：2026 年 12 月 25 日。支持从 ETKN 原地平滑升级，也支持通过原生 MCP / Agent 一键迁移 MoviePilot 与 Emby。</p></div><div class="home-help-actions"><a class="wiki-button primary" :href="withBase('/zh/guide/')">进入使用教程 <span aria-hidden="true">→</span></a><a class="wiki-button" href="https://t.me/+jd5Y1Loi4bs4MzA1" target="_blank" rel="noopener noreferrer">加入 Telegram 群组 <span aria-hidden="true">↗</span></a></div></section>
   </div>
 </template>

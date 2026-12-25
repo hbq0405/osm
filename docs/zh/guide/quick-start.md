@@ -54,6 +54,7 @@ docker compose logs --tail=100 osm
 ## 5. 按需继续
 
 - 无 IPv4 公网外网访问：[一键配置网络穿透与 Cloudflare 307 重定向](/zh/guide/network-traversal)。
+- 从 MoviePilot / Emby 切换或接入外部 AI 助手：[AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)。
 - 手机与平板观看：[安装 iOS / iPadOS 客户端（当前需自签安装）](/zh/guide/ios-client)。
 - 电视观看：[安装 Android TV 客户端](/zh/guide/tv-client)。
 - 观看记录联通：[配置 Trakt 同步与推荐](/zh/guide/trakt)。

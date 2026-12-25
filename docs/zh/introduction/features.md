@@ -1,6 +1,6 @@
 # 功能一览
 
-按 2026 年 12 月 24 日的 OneStop Media（OSM）实现梳理。先按目标进入教程，再根据实际需求和用户权限模板启用所需功能。
+按 2026 年 12 月 25 日的 OneStop Media（OSM）实现梳理。先按目标进入教程，再根据实际需求和用户权限模板启用所需功能。
 
 ::: tip 软件一站式全功能永久免费
 OneStop Media（OSM）软件全部核心能力均**永久免费开放**，无 Plus/Pro 捐赠门槛、无授权卡密限制、无媒体库数量上限，开箱即用。
@@ -33,14 +33,15 @@ OneStop Media（OSM）软件全部核心能力均**永久免费开放**，无 Pl
 | 统一订阅 | 汇总追剧、演员、合集、探索与 Trakt 推荐需求，按来源尝试资源 | [订阅中心](/zh/guide/subscribe-assistant) |
 | 持续追更 | 追剧、缺集和片头片尾维护 | [智能追剧](/zh/guide/watchlist) |
 | 演员与合集 | 关注参演作品、补齐 TMDb 合集成员 | [演员订阅](/zh/guide/actor-subscriptions) |
-| 洗版 | 按当前规则判断版本优先级与替换 | [洗版功能](/zh/guide/washing) |
+| 洗版 | 按当前规则判断版本优先级与替换，分集洗版锁版自动联动锁定官站并支持回退来源站 | [洗版功能](/zh/guide/washing) |
 
 ## 媒体库与维护
 
+- [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)：原生 Streamable HTTP MCP 与等价 REST 接口，通过分权 Agent Token 让外部 AI 助手安全完成 MoviePilot + Emby 一键迁移、故障排障、PT 站点调优与日常维护，默认 `dry_run` 预演、零明文凭据回吐并带完整审计日志。
 - [网络穿透与 Cloudflare 令牌](/zh/guide/network-traversal)：**无 IPv4 公网刚需**，一键部署 Cloudflare 307 重定向与自动 HTTPS 证书续期，固定域名外网直连，同时支持企微固定回调与多下载器自动打洞。
 - [媒体库管理](/zh/guide/media-management)：榜单、规则、个人推荐和指定路径；分组、封面、分面/文件夹浏览、缺图筛选、预览缩略图（BIF）、元数据与图片编辑。
 - [增强功能](/zh/guide/enhancements)：封面、监控上传、自动打标、去重、弹幕和分享入库。
-- [任务中心](/zh/guide/scheduler)：当前/历史任务、自动任务链、CRON、重试、Trakt 推荐任务与只读智能排查。
+- [任务中心](/zh/guide/scheduler)：当前/历史任务、自动任务链、CRON、重试、Trakt 推荐任务、只读智能排查与一键提交脱敏 GitHub Issue（`hbq0405/osm`）。
 - [整理记录](/zh/guide/organize-records)：核对文件结果，纠错、重组与查看事件。
 - [用户与权限](/zh/guide/user-management)：模板（支持管理员自身分配）、邀请、Trakt 订阅权限、媒体可见范围和个人偏好。
 - [外部集成](/zh/guide/integrations)：TMDb、Fanart、Bangumi、AI、Trakt、Telegram；PT 站点与下载器由内置引擎管理。
