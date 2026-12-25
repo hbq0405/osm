@@ -75,9 +75,9 @@ const highlights = [
       </a>
       <a class="highlight-featured" :href="withBase(guideLink('ai-agent-mcp'))">
         <div class="featured-copy">
-          <p class="featured-badge"><span class="status-dot" />新能力 · MCP / AGENT · 一键迁移与 AI 运维</p>
-          <h3>原生接入外部 AI 助手，3 步完成 MoviePilot + Emby 一键迁移与日常排障。</h3>
-          <p>支持 Cindy、Claude Code、Cursor、OpenClaw、Codex 等客户端通过 Streamable HTTP MCP 或等价 REST 安全连入 OSM，提供 15 个分权工具。写操作默认先预演差异、全链路脱敏零明文凭据回吐、全程审计可追溯，并支持任务中心一键提交脱敏 GitHub Issue。</p>
+          <p class="featured-badge"><span class="status-dot" />新能力 · MCP / AGENT · 新手向导 · 一键迁移与 AI 运维</p>
+          <h3>原生接入外部 AI 助手，3 步完成新手初始化、MP + Emby 一键迁移与日常排障。</h3>
+          <p>支持 Cindy、Claude Code、Cursor、OpenClaw、Codex 等客户端通过 Streamable HTTP MCP 或等价 REST 安全连入 OSM，提供 16 个分权工具与 3 套内置提示词（新手基础配置向导、一键迁移、日常排障）。写操作默认先预演差异、全链路脱敏零明文凭据回吐、全程审计可追溯，并支持任务中心一键提交脱敏 GitHub Issue。</p>
         </div>
         <span class="wiki-button primary featured-cta">了解 AI 接入与迁移 <span aria-hidden="true">↗</span></span>
       </a>

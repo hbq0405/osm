@@ -1,11 +1,11 @@
 ---
 title: AI 接入与一键迁移（MCP / Agent）
-description: 使用 OSM 原生 Streamable HTTP MCP 与分权 Agent Token，让外部 AI 助手安全完成 MoviePilot + Emby 一键迁移、故障排查、PT 调优与日常运维。
+description: 使用 OSM 原生 Streamable HTTP MCP 与分权 Agent Token，让外部 AI 助手安全完成新手基础配置向导、MoviePilot + Emby 一键迁移、整理与洗版规则调优及日常运维。
 ---
 
 # AI 接入与一键迁移（MCP / Agent）
 
-OneStop Media（OSM）内置原生 **MCP（Model Context Protocol）Streamable HTTP** 与等价 **REST Agent 接口**，面向 Cindy、Claude Code、Cursor、OpenClaw、Codex 等外部 AI 助手开放 **15 个安全受控工具**。你无需手动逐项搬运配置或进容器翻日志，让 AI 在**默认预演、零明文凭据回吐、全程审计可追溯**的前提下，帮你完成 MoviePilot + Emby 一键迁移、故障诊断与日常运维。
+OneStop Media（OSM）内置原生 **MCP（Model Context Protocol）Streamable HTTP** 与等价 **REST Agent 接口**，面向 Cindy、Claude Code、Cursor、OpenClaw、Codex 等外部 AI 助手开放 **16 个安全受控工具**。你无需手动逐项搬运配置、硬啃复杂的分类/洗版规则或进容器翻日志，让 AI 在**默认预演、零明文凭据回吐、全程审计可追溯**的前提下，帮你完成新手基础配置、MoviePilot + Emby 一键迁移、故障诊断与日常运维。
 
 ::: tip 全功能永久免费开放
 原生 MCP / Agent 接入、一键迁移工具与 AI 审计日志均属于 OSM 核心能力，**全功能永久免费开放**，不设功能分级或调用次数限制。
@@ -73,14 +73,15 @@ OSM 的原生 MCP 入口为 **`http(s)://你的OSM地址/api/mcp`**（采用 **S
 
 ### 第 3 步：复制内置预设提示词发给 AI 助手
 
-弹窗和配置页面都内置了两套经过验证的标准提示词，点击一键复制后直接发给已连接 OSM 的 AI 助手即可开干：
+弹窗和配置页面都内置了**三套**经过验证的标准提示词（同时已注册为 MCP `prompts/list` 提示词），点击一键复制后直接发给已连接 OSM 的 AI 助手即可开干：
 
-- **「MP / Emby 一键迁移」提示词**：引导 AI 按「盘点现状 → 获取 PT 模板 → 预演并导入 MoviePilot → 预演并导入 Emby → 全链路连通性自检」顺序操作。
-- **「日常排障与后期维护」提示词**：引导 AI 先读取运行态健康摘要与失败任务明细，再按需进行 PT 站点限流调优、模块配置微调、失败任务重试、媒体库刷新或生成脱敏 GitHub Issue 草稿。
+- **「新手基础配置向导」（`setup_osm_wizard`）**：用通俗大白话交互式引导小白完成 OSM 初始配置——涵盖使用方式（纯本地 / 115 网盘 / 两者兼用）、智能分类、洗版优先级与电影多版本槽位、重命名模板、季一致性、网络代理及通知，先预演确认再落库并执行全链路自检。
+- **「MP / Emby 一键迁移」（`migrate_from_mp_and_emby`）**：引导 AI 按「盘点现状 → 获取 PT 模板 → 预演并导入 MoviePilot → 预演并导入 Emby → 全链路连通性自检」顺序操作。
+- **「日常排障与后期维护」（`diagnose_osm`）**：引导 AI 先读取运行态健康摘要与失败任务明细，再按需进行 PT 站点限流调优、整理/洗版与模块配置微调、失败任务重试、媒体库刷新或生成脱敏 GitHub Issue 草稿。
 
-## 15 个内置工具能力一览
+## 16 个内置工具能力一览
 
-OSM 当前内置 **15 个受控工具**，按场景分为四组：
+OSM 当前内置 **16 个受控工具**，按场景分为四组：
 
 ### 1. 只读盘点与诊断（6 个，`read` 权限）
 
@@ -100,13 +101,14 @@ OSM 当前内置 **15 个受控工具**，按场景分为四组：
 | `osm_migrate_moviepilot` | 幂等导入 MoviePilot 资产：网络代理、TMDb API Key、CookieCloud、PT 站点、下载器、追剧订阅与通知渠道；默认 `dry_run: true` 且 `overwrite: false` |
 | `osm_migrate_emby` | 幂等导入 Emby 路径媒体库、用户账号与播放记录；默认 `dry_run: true`，播放记录严格按精确身份匹配，不按旧 ItemId 或片名模糊误配 |
 
-### 3. 日常排障与安全运维（6 个，`read` / `ops:write` 分权，写操作默认 `dry_run: true`）
+### 3. 日常排障与安全运维（7 个，`read` / `ops:write` 分权，写操作默认 `dry_run: true`）
 
 | 工具名 | 权限与默认行为 | 作用说明 |
 | --- | --- | --- |
 | `osm_search_resources` | `read`（只读） | 只读检索本地媒体库、共享池或 PT 聚合站点资源 |
 | `osm_manage_pt_sites` | 列表 `read`；其余 `ops:write`（默认 `dry_run: true`） | 查看站点列表、调整限流/启停/搜索/RSS/养站/代理等参数、单站连通性测活或执行 CookieCloud 同步 |
 | `osm_manage_config` | 查看 `read`；更新 `ops:write`（默认 `dry_run: true`） | 查看或微调白名单模块配置（`network`、`telegram_notifications`、`watchlist`、`collections`、`organize`、`metadata`、`emby`、`p115`、`tmdb`、`fanart`、`bangumi`、`omdb`、`danmaku`、`task_center`、`media_dedup`、`pt_filter`），始终剥离敏感凭据 |
+| `osm_manage_organize_rules` | `get`/`defaults` 需 `read`；`update`/`sync_p115_dirs` 需 `ops:write`（默认 `dry_run: true`） | 读取与安全配置 OSM 整理与洗版规则：`get` 读取现网规则与目录上下文；`defaults` 获取官方默认模板与精确结构指南 `schema_guide`；`update` 默认 `dry_run: true` 预览校验更新 `usage_mode`、`categories`、`washing`（含洗版优先级与电影多版本槽位）、`rename`、`consistency`、`episode_regex`（支持 `revision` 乐观锁，**严格拦截删除已有分类或触发物理目录搬迁**）；`sync_p115_dirs` 在 115 模式下自动同步创建缺失的分类目录 |
 | `osm_manage_subscriptions` | 列表 `read`；写操作 `ops:write`（默认 `dry_run: true`） | 查询追剧订阅，或新增/调整订阅状态与画质偏好 |
 | `osm_retry_task` | `ops:write`（默认 `dry_run: true`） | 安全重试指定 `run_id` 中失败的任务项 |
 | `osm_trigger_maintenance` | `ops:write`（默认 `dry_run: true`） | 触发白名单安全维护动作：`refresh_library`（刷新指定库）、`refresh_all_libraries`（刷新全部库）、`pt_health_check`（PT 站健康巡检）、`pt_detect_rss`（探测 RSS）、`shared_pool_refresh`（刷新共享池状态）、`subscription_search`（触发订阅搜索） |
@@ -125,8 +127,17 @@ OSM 当前内置 **15 个受控工具**，按场景分为四组：
 
 1. **默认 `dry_run: true` 先预演后落库**：所有迁移与运维变更工具默认仅返回预演差异（新增、更新、跳过与警告明细），确认无误后再显式传入 `dry_run: false` 正式执行。
 2. **全链路脱敏，零明文凭据回吐**：无论工具返回结果、错误提示还是审计摘要，都会经过统一脱敏管道过滤密码、Cookie、API Key、Passkey、Bot Token、115 Token、`pick_code`、`Authorization` 头、URL 内嵌账密与 `osm_ag_` 令牌，仅暴露 `configured: true/false` 等非敏感状态元数据。
-3. **无不可逆破坏性接口**：不开放删库、删用户、清空数据或删除 115 网盘文件等破坏性工具；模块配置修改与维护动作均受严格白名单约束。
+3. **无不可逆破坏性接口**：不开放删库、删用户、清空数据、删除已有智能分类、直接触发物理目录搬迁或删除 115 网盘文件等破坏性工具；如需停用分类只能置 `enabled: false`，涉及删除分类或搬迁物理目录必须前往 OSM Web 界面预检确认；模块配置修改与维护动作均受严格白名单约束。
 4. **AI 操作审计日志全程可追溯**：在 **设置 › AI 接入与一键迁移** 页面底部提供 **AI 操作审计日志** 表格，记录每次调用的时间、Token 名称、通道（MCP / REST）、工具名、模式（预演 / 实写查询）、执行状态与脱敏摘要，随时可核查。
+
+## 新手基础配置向导实践说明
+
+如果你是第一次部署 OSM，面对智能分类、洗版优先级、重命名模板和季一致性不知道怎么下手，推荐使用 **「全功能 AI 运维」** 预设 Token（或在自定义创建中勾选 `read` + `ops:write`），配合 **「新手基础配置向导」（`setup_osm_wizard`）** 预设提示词，让 AI 按 4 步交互式帮你配完：
+
+1. **静默盘点现状与规则结构**：AI 先调用 `osm_inspect_state`、`osm_manage_organize_rules(action="get")` 与 `osm_manage_organize_rules(action="defaults")`，摸清当前实例状态、官方默认模板以及合法字段枚举（`schema_guide`）。
+2. **大白话分点确认需求**：AI 会用通俗问题向你确认 4 件事——使用方式（纯本地硬链/本地媒体、115 网盘整理或两者兼用）、智能分类习惯（电影/剧集/动漫/纪录片/综艺及地区/语言/追剧中细分）、洗版画质偏好（覆盖模式、4K/1080p、杜比视界/HDR/SDR、国语/中字、码率上限或电影多版本槽位）以及是否需要配置网络代理与 Telegram / 企微 / 飞书通知。
+3. **预演校验方案**：AI 自动调用 `osm_manage_config` 与 `osm_manage_organize_rules(action="update", dry_run=true)`（115 模式下顺带预览 `action="sync_p115_dirs", dry_run=true`），把校验通过的变更清单整理成清晰中文让你核对。
+4. **确认落库与全链路自检**：经你确认后，AI 才以 `dry_run: false` 依次落库（115 模式按需同步创建缺失分类目录），最后自动调用 `osm_verify_setup` 执行全链路连通性自检并输出核对报告。
 
 ## MoviePilot + Emby 一键迁移实践说明
 

@@ -33,7 +33,7 @@ export const categories = [
     ['整理记录', 'organize-records', '纠错 重组 识别 未识别']
   ] },
   { title: '自动化与维护', note: '让日常流程自己运转', items: [
-    ['AI 接入与一键迁移（MCP）', 'ai-agent-mcp', 'AI Agent MCP Token 一键迁移 MoviePilot Emby 排障 运维 审计 Cindy Claude Cursor OpenClaw Codex Issue'],
+    ['AI 接入与一键迁移（MCP）', 'ai-agent-mcp', 'AI Agent MCP Token 新手基础配置向导 setup_osm_wizard 整理规则 洗版 智能分类 一键迁移 MoviePilot Emby 排障 运维 审计 Cindy Claude Cursor OpenClaw Codex Issue'],
     ['Web 控制台', 'web-ui', '后台 菜单 管理 个人中心'],
     ['任务与调度', 'scheduler', '日志 CRON 定时 重试 智能排查 Trakt'],
     ['实时监控', 'monitor', '目录 扫描 自动'],

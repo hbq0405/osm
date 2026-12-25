@@ -37,7 +37,7 @@ OneStop Media（OSM）软件全部核心能力均**永久免费开放**，无 Pl
 
 ## 媒体库与维护
 
-- [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)：原生 Streamable HTTP MCP 与等价 REST 接口，通过分权 Agent Token 让外部 AI 助手安全完成 MoviePilot + Emby 一键迁移、故障排障、PT 站点调优与日常维护，默认 `dry_run` 预演、零明文凭据回吐并带完整审计日志。
+- [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)：原生 Streamable HTTP MCP 与等价 REST 接口，开放 16 个安全受控工具与 3 套预设提示词（新手基础配置向导、MP / Emby 一键迁移、日常排障维护），支持用大白话协助配置智能分类/洗版优先级/重命名模板并默认 `dry_run` 预演、零明文凭据回吐且带完整审计日志。
 - [网络穿透与 Cloudflare 令牌](/zh/guide/network-traversal)：**无 IPv4 公网刚需**，一键部署 Cloudflare 307 重定向与自动 HTTPS 证书续期，固定域名外网直连，同时支持企微固定回调与多下载器自动打洞。
 - [媒体库管理](/zh/guide/media-management)：榜单、规则、个人推荐和指定路径；分组、封面、分面/文件夹浏览、缺图筛选、预览缩略图（BIF）、元数据与图片编辑。
 - [增强功能](/zh/guide/enhancements)：封面、监控上传、自动打标、去重、弹幕和分享入库。

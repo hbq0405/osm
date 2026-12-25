@@ -23,7 +23,7 @@ OSM 由 ETKN（ETKvNext）完整演进而来，沿用成熟的 Vue 前端与 Pos
 ## 按需启用
 
 - [网络穿透（一键 CF 307 重定向）](/zh/guide/network-traversal)：无 IPv4 公网用户的刚需功能，一键部署 Cloudflare 307 重定向与自动 HTTPS 证书续期，外出用固定域名直连家中片库，同时支持企微固定回调与多下载器自动打洞。
-- [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)：原生 Streamable HTTP MCP 与等价 REST 接口，通过分权 Agent Token 让外部 AI 助手（Cindy / Claude Code / Cursor / OpenClaw / Codex）安全完成 MoviePilot + Emby 一键迁移、日志排障、PT 调优与日常维护。
+- [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)：原生 Streamable HTTP MCP 与等价 REST 接口，内置 16 个分权工具与「新手基础配置向导」「MP / Emby 一键迁移」「日常排障维护」三套提示词，让外部 AI 助手（Cindy / Claude Code / Cursor / OpenClaw / Codex）安全完成新手初始化、一键迁移、整理与洗版规则调优及日志排障。
 - [内置 PT](/zh/guide/pt)：站点搜索、CookieCloud、RSS、下载器、本地/115 入库与自动辅种。
 - 免自建应用的 Trakt 一键绑定、播放自动同步、双向全量历史与推荐导入。
 - 内网自动缓存与官方客户端转码（内置 FFmpeg 9.1 与硬件加速支持）。

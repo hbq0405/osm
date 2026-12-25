@@ -28,7 +28,7 @@
 
 - **数据源**：TMDb 是主要影视识别和元数据来源；Fanart、Bangumi 按需要启用。
 - **网络**：为 TMDb、GitHub、Telegram、re0、Trakt 等外部请求配置代理。
-- **AI**：在 **设置 › 账号与连接 › AI 服务** 填大模型 API Key，用于 OSM 内置翻译、文件名辅助识别、字幕翻译和任务智能排查，核心入库不依赖 AI 才能完成。如果你想让外部 AI 助手（Cindy / Claude Code / Cursor / OpenClaw / Codex）连进 OSM 帮你完成 MoviePilot + Emby 一键迁移或运维排障，请前往 **设置 › AI 接入与一键迁移**，详见 [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)。
+- **AI**：在 **设置 › 账号与连接 › AI 服务** 填大模型 API Key，用于 OSM 内置翻译、文件名辅助识别、字幕翻译和任务智能排查，核心入库不依赖 AI 才能完成。如果你想让外部 AI 助手（Cindy / Claude Code / Cursor / OpenClaw / Codex）用大白话帮你完成新手初始化（使用方式、智能分类、洗版优先级、重命名模板、代理与通知）、MoviePilot + Emby 一键迁移或日常排障，请前往 **设置 › AI 接入与一键迁移** 复制「新手基础配置向导」等预设提示词，详见 [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)。
 - **TG 通知**：填写 Bot Token、接收 Chat ID，并选择通知类型。
 
 凭据以安全引用保存，页面只显示“已配置”状态，不把完整 Key 或 Token 返回给前端。
