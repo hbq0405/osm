@@ -36,6 +36,8 @@ export default defineConfig({
           { text: '快速开始', link: '/zh/guide/quick-start' },
           { text: 'Docker 部署与升级', link: '/zh/guide/docker' },
           { text: '首次配置', link: '/zh/guide/first-run' },
+          { text: '智能分类', link: '/zh/guide/smart-categories' },
+          { text: '洗版功能', link: '/zh/guide/washing' },
           { text: '配置项总览', link: '/zh/guide/config' }
         ] },
         { text: '02 · 观看与聆听', items: [
@@ -56,8 +58,7 @@ export default defineConfig({
           { text: '订阅中心', link: '/zh/guide/subscribe-assistant' },
           { text: '智能追剧', link: '/zh/guide/watchlist' },
           { text: '演员订阅', link: '/zh/guide/actor-subscriptions' },
-          { text: '115 网盘与整理', link: '/zh/guide/p115' },
-          { text: '洗版功能', link: '/zh/guide/washing' }
+          { text: '115 网盘与整理', link: '/zh/guide/p115' }
         ] },
         { text: '04 · 管理媒体库', collapsed: true, items: [
           { text: '媒体库、分组与分面', link: '/zh/guide/media-management' },

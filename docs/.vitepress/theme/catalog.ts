@@ -3,6 +3,8 @@ export const categories = [
     ['快速开始', 'quick-start', '安装 新手 首次 本地 云盘 OSM'],
     ['Docker 部署与升级', 'docker', 'Compose NAS Unraid 升级 ETKN 迁移 端口 8097'],
     ['首次配置', 'first-run', '登录 管理员 115 TMDb 授权 恢复'],
+    ['智能分类', 'smart-categories', '智能分类 分类规则 默认模板 原始语言 原语言 华语片 日韩片 欧美片 国漫 日番 动漫 纪录片 综艺 追剧中 主分类 目录树 CID 对齐'],
+    ['洗版功能', 'washing', '洗版 优先级 阶梯 默认模板 4K 1080p 杜比 HDR 省空间 原产国豁免 中文字幕 外文字幕 排除规则 规则测试器 多版本槽位 硬字幕 纯净版 锁版 官站 来源站'],
     ['配置项总览', 'config', '基础设置 网络 AI 数据源 Trakt']
   ] },
   { title: '观看与聆听', note: '网页、苹果、电视、音乐、照片与同步', items: [
@@ -23,8 +25,7 @@ export const categories = [
     ['订阅中心', 'subscribe-assistant', '榜单 需求 来源 订阅助手 洗版 超时 Trakt 推荐'],
     ['智能追剧', 'watchlist', '缺集 完结 片头 片尾'],
     ['演员订阅', 'actor-subscriptions', '人物 参演 作品'],
-    ['115 网盘与整理', 'p115', '授权 Cookie OpenAPI STRM 分享入库'],
-    ['洗版功能', 'washing', '优先级 版本 替换 质量 锁版 官站 来源站']
+    ['115 网盘与整理', 'p115', '授权 Cookie OpenAPI STRM 分享入库 目录树 智能分类']
   ] },
   { title: '管理媒体库', note: '有序归档，轻松查找', items: [
     ['媒体库、分组与分面', 'media-management', '原生 分组 封面 题材 年份 演员 编辑 BIF 缩略图 缺图'],
