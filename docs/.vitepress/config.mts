@@ -42,6 +42,7 @@ export default defineConfig({
         ] },
         { text: '02 · 观看与聆听', items: [
           { text: '网页客户端', link: '/zh/guide/web-client' },
+          { text: 'Android 手机 / 平板客户端', link: '/zh/guide/android-client' },
           { text: 'iOS / iPadOS 客户端', link: '/zh/guide/ios-client' },
           { text: 'Android TV 客户端', link: '/zh/guide/tv-client' },
           { text: '音乐库、歌单与 MV', link: '/zh/guide/music' },

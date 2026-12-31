@@ -7,10 +7,11 @@ export const categories = [
     ['洗版功能', 'washing', '洗版 优先级 阶梯 默认模板 4K 1080p 杜比 HDR 省空间 原产国豁免 中文字幕 外文字幕 排除规则 规则测试器 多版本槽位 硬字幕 纯净版 锁版 官站 来源站'],
     ['配置项总览', 'config', '基础设置 网络 AI 数据源 Trakt']
   ] },
-  { title: '观看与聆听', note: '网页、苹果、电视、音乐、照片与同步', items: [
+  { title: '观看与聆听', note: '网页、安卓、苹果、电视、音乐、照片与同步', items: [
     ['网页客户端', 'web-client', 'Web 浏览器 海报墙 搜索 收藏 文件夹 连播 旋转 画质 音轨'],
+    ['Android 手机 / 平板客户端', 'android-client', 'Android 安卓 手机 平板 APK 免费 直装 Media3 ExoPlayer libass ASS PGS 透明字幕 AI 翻译 弹幕 音乐 照片 麒麟 老机型'],
     ['iOS / iPadOS 客户端（需自签）', 'ios-client', 'iOS iPadOS iPhone iPad 苹果 自签 IPA Sideloadly AltStore SideStore TrollStore 原生 硬解 蓝光 ISO ASS PGS 弹幕 画中画 AirPlay'],
-    ['Android TV 客户端', 'tv-client', 'ETKN TV 安卓 电视 Android 遥控器 APK 原盘 ISO BDMV'],
+    ['Android TV 客户端', 'tv-client', 'ETKN TV OSM TV 安卓 电视 Android 遥控器 APK 原盘 ISO BDMV'],
     ['音乐库、歌单与 MV', 'music', '专辑 歌手 歌曲 MV 音乐原声 频谱 歌词 语种 网易云 文件夹 随机 循环'],
     ['照片库与 AI 整理', 'photos', '照片 相册 人脸识别 人物 地理定位 地点 语义搜索 CLIP 幻灯片 美化 调色 AI 修复 超分 老照片 去重 手机同步'],
     ['内网缓存与转码', 'playback-cache', '卡顿 QSV 硬件 HDR 缓冲 磁盘 FFmpeg'],
@@ -48,7 +49,7 @@ export const categories = [
 
 export const journeys = [
   { number: '01', title: '第一次使用 / 升级', text: '全新部署 OSM，或从 ETKN 平滑切换镜像并保留数据。', link: 'quick-start', label: '从这里开始' },
-  { number: '02', title: '我想直接看片听歌', text: '在浏览器、iPhone / iPad 或电视打开片库、欣赏音乐与 MV，并同步 Trakt。', link: 'web-client', label: '选择播放方式' },
+  { number: '02', title: '我想直接看片听歌', text: '在浏览器、安卓手机/平板、iPhone / iPad 或电视打开片库、欣赏音乐与 MV，并同步 Trakt。', link: 'web-client', label: '选择播放方式' },
   { number: '03', title: '让片库自动更新', text: '接入内置 PT、共享池、订阅追更与 Trakt 推荐，再交给任务中心。', link: 'subscribe-assistant', label: '配置自动追更' },
   { number: '04', title: '我遇到了问题', text: '连接、升级、入库、播放或 Trakt 同步，按现象逐步排查。', link: '../faq/troubleshooting', label: '查看排查指南' }
 ]

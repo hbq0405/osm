@@ -108,4 +108,4 @@ OSM iOS / iPadOS 客户端**尚未上架 App Store**，目前官方发布的是*
 
 先确认手机/平板与 OSM 处于同一局域网，检查系统 **设置 → OSM → 本地网络** 权限是否已允许，并核对服务器地址与端口（新部署默认 `8097`）；如使用内网 HTTP 地址，确认登录页已关闭 HTTPS 开关。
 
-相关：[网页客户端](/zh/guide/web-client) · [Android TV 客户端](/zh/guide/tv-client) · [字幕与 AI 翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [故障排查](/zh/faq/troubleshooting)。
+相关：[网页客户端](/zh/guide/web-client) · [Android 手机 / 平板客户端](/zh/guide/android-client) · [Android TV 客户端](/zh/guide/tv-client) · [字幕与 AI 翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [故障排查](/zh/faq/troubleshooting)。

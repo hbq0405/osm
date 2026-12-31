@@ -1,5 +1,5 @@
 name: Bug 反馈
-description: 反馈 OneStop Media（OSM）服务端、网页端、iOS/iPadOS 或 Android TV 使用中的异常
+description: 反馈 OneStop Media（OSM）服务端、网页端、Android 手机/平板、iOS/iPadOS 或 Android TV 使用中的异常
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -23,6 +23,7 @@ body:
       options:
         - 服务端 / 管理后台
         - 网页客户端（Web）
+        - Android 手机 / 平板客户端
         - iOS / iPadOS 客户端
         - Android TV 客户端
         - 网络穿透 / Cloudflare 重定向

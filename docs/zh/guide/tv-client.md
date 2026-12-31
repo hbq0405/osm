@@ -4,7 +4,7 @@ description: 安装原生 Android TV 客户端（ETKN TV），连接 OSM 媒体�
 
 # Android TV 客户端
 
-OSM 原生兼容 **ETKN TV** Android TV 客户端，面向遥控器与大屏使用。需要 **Android 7（API 24）及以上** 和可访问的 OSM 媒体服务器。
+OSM 原生兼容 **ETKN TV / OSM TV** Android TV 客户端，面向遥控器与大屏电视/机顶盒使用。需要 **Android 7（API 24）及以上** 和可访问的 OSM 媒体服务器。安卓手机与触屏平板请改用 [Android 手机 / 平板客户端](/zh/guide/android-client)。
 
 ## 下载与连接
 
@@ -54,4 +54,4 @@ OSM 原生兼容 **ETKN TV** Android TV 客户端，面向遥控器与大屏使�
 
 设置中检查更新，客户端会校验包名、版本、文件哈希与安装签名，再交给系统确认安装。APK 下载与系统安装完成是两步；电视仍需允许对应安装操作。
 
-相关：[iOS / iPadOS 客户端](/zh/guide/ios-client) · [字幕与翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [Trakt 同步与推荐](/zh/guide/trakt) · [故障排查](/zh/faq/troubleshooting)。
+相关：[Android 手机 / 平板客户端](/zh/guide/android-client) · [iOS / iPadOS 客户端](/zh/guide/ios-client) · [字幕与翻译](/zh/guide/subtitles) · [弹幕](/zh/guide/danmaku) · [Trakt 同步与推荐](/zh/guide/trakt) · [故障排查](/zh/faq/troubleshooting)。

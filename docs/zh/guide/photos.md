@@ -14,7 +14,7 @@ OSM 内置完整的家庭照片库与本地 AI 整理体验：支持**照片墙�
 
 1. 管理员进入 **媒体管理**，点击 **新建媒体库**，选择 **指定路径** 来源，内容类型选择 **照片**。
 2. 填写容器内可读取的照片目录路径与访问权限模板，保存后执行刷新入库。
-3. 入库完成后，拥有可见照片库的账号即可在网页客户端（及 iOS / iPadOS 客户端）浏览照片库。
+3. 入库完成后，拥有可见照片库的账号即可在网页客户端（及 [Android 手机 / 平板](/zh/guide/android-client) 与 [iOS / iPadOS](/zh/guide/ios-client) 客户端）浏览照片库。
 
 ### 下载照片 AI 与离线地理组件
 
@@ -109,4 +109,4 @@ OSM 使用本地离线人脸检测与特征聚类（YuNet / SFace），自动从
 
 浏览器安全策略仅在 **HTTPS**（或 `localhost`）安全上下文下开放 WebGPU 显卡加速。使用局域网纯 HTTP 地址访问时会自动降级为浏览器本地 CPU 计算；改用 HTTPS 域名访问即可自动调用电脑显卡加速。
 
-相关：[媒体库、分组与分面](/zh/guide/media-management) · [网页客户端](/zh/guide/web-client) · [音乐库、歌单与 MV](/zh/guide/music) · [iOS / iPadOS 客户端](/zh/guide/ios-client) · [网络穿透与 Cloudflare 令牌](/zh/guide/network-traversal)。
+相关：[媒体库、分组与分面](/zh/guide/media-management) · [网页客户端](/zh/guide/web-client) · [音乐库、歌单与 MV](/zh/guide/music) · [Android 手机 / 平板客户端](/zh/guide/android-client) · [iOS / iPadOS 客户端](/zh/guide/ios-client) · [网络穿透与 Cloudflare 令牌](/zh/guide/network-traversal)。

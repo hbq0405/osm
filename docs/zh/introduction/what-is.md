@@ -1,6 +1,6 @@
 # 认识 OneStop Media（OSM）
 
-OneStop Media（简称 **OSM**）定位为一站式家庭影院——从收片到观影，把资源获取、自动整理、订阅追更、Trakt 同步和媒体播放放进同一套系统。它采用高性能 Go 后端，自带内置媒体服务、网页客户端，配套原生 [iOS / iPadOS 客户端](/zh/guide/ios-client)（当前需自签安装）与 [Android TV 客户端](/zh/guide/tv-client)，并兼容第三方 Emby/Jellyfin 客户端。
+OneStop Media（简称 **OSM**）定位为一站式家庭影院——从收片到观影，把资源获取、自动整理、订阅追更、Trakt 同步和媒体播放放进同一套系统。它采用高性能 Go 后端，自带内置媒体服务、网页客户端，配套原生 [Android 手机 / 平板客户端](/zh/guide/android-client)（免费直装 APK）、[iOS / iPadOS 客户端](/zh/guide/ios-client)（当前需自签安装）与 [Android TV 客户端](/zh/guide/tv-client)，并兼容第三方 Emby/Jellyfin 客户端。
 
 OSM 由 ETKN（ETKvNext）完整演进而来，沿用成熟的 Vue 前端与 PostgreSQL 数据模型，支持从 ETKN 原地平滑升级。
 
@@ -15,7 +15,7 @@ OSM 由 ETKN（ETKvNext）完整演进而来，沿用成熟的 Vue 前端与 Pos
 1. **找到资源**：从共享池（含影视、音乐与 MV）、Telegram 频道、内置 PT、re0、Trakt 推荐或手动链接接入。
 2. **整理入库**：识别、归类、生成 STRM，补齐影视/音乐元数据、预览缩略图与媒体信息。
 3. **持续追更**：用追剧、演员、合集、榜单或 Trakt 推荐产生订阅需求。
-4. **打开就看**：网页、iOS / iPadOS 和 TV 浏览片库、欣赏音乐与 MV，切换版本、音轨、字幕并同步进度与 Trakt。
+4. **打开就看**：网页、Android、iOS / iPadOS 和 TV 浏览片库、欣赏音乐与 MV，切换版本、音轨、字幕并同步进度与 Trakt。
 5. **跟踪结果**：任务中心看入库过程，播放中心看会话和统计。
 
 已有本地视频、家庭视频和音乐也可以按对应内容类型加入，不必先搬进 115。
@@ -46,6 +46,6 @@ PostgreSQL 保存媒体、配置、用户与任务；`/config` 和实际媒体�
 
 本站由公开文档与反馈仓库 [`hbq0405/osm`](https://github.com/hbq0405/osm) 托管，内容面向 **OneStop Media（OSM）**。OSM 主程序源码仓库为私有，阅读文档、提交反馈与拉取公开镜像均不需要源码访问权限。
 
-本轮主要功能按 2026 年 12 月 25 日的 OSM 实现核对（含全功能永久免费开放、原生 MCP / Agent 接入与一键迁移、分集洗版锁版联动锁官站、原生 iOS / iPadOS 客户端自签版、内置 PT、Trakt 同步、音乐与 MV 及共享池 O币互助等当前能力）。实际入口受安装版本、用户权限模板、外部来源可用性和客户端能力影响；示例端口不能覆盖已有保存配置。
+本轮主要功能按 2026 年 12 月 31 日的 OSM 实现核对（含全功能永久免费开放、原生 MCP / Agent 接入与一键迁移、分集洗版锁版联动锁官站、原生 Android 手机/平板客户端与 iOS / iPadOS 自签版、内置 PT、Trakt 同步、音乐与 MV、照片库 AI 整理及共享池 O币互助等当前能力）。实际入口受安装版本、用户权限模板、外部来源可用性和客户端能力影响；示例端口不能覆盖已有保存配置。
 
 开始使用：[快速开始](/zh/guide/quick-start) · [Docker 部署与升级](/zh/guide/docker) · [全部教程](/zh/guide/)。

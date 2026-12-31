@@ -19,6 +19,7 @@
 - **AI 接入与一键迁移（MCP / Agent）**：内置原生 Streamable HTTP MCP（`/api/mcp`）与等价 REST 接口，提供 16 个分权安全工具与 3 套预设提示词（新手基础配置向导、MP / Emby 一键迁移、日常排障维护），让 Cindy、Claude Code、Cursor、OpenClaw、Codex 等外部 AI 助手安全协助小白初始化整理/洗版规则、完成一键迁移与日常运维，默认预演、全链路脱敏且全程审计可追溯，详见 [AI 接入与一键迁移（MCP / Agent）](https://osm.55565576.xyz/zh/guide/ai-agent-mcp.html)。
 - **多端原生观影与聆听**：
   - **网页客户端**：浏览器直达海报墙、文件夹连播、内网缓存与转码、音乐与 MV、照片库浏览。
+  - **Android 手机 / 平板原生客户端（免费直装 APK，无需自签）**：Kotlin + Jetpack Compose 原生适配，最低支持 Android 8.0+，支持 Media3 硬解、libass/PGS/透明字幕、AI 实时翻译、弹幕、音乐后台播放与照片灯箱，详见 [Android 手机 / 平板客户端指南](https://osm.55565576.xyz/zh/guide/android-client.html)（[APK 发行页](https://github.com/hbq0405/osm-android/releases)）。
   - **iOS / iPadOS 原生客户端（当前需自签安装）**：iPhone / iPad 双端原生 SwiftUI 适配，支持硬解 HDR/杜比视界、蓝光 ISO、ASS/PGS 字幕、AI 实时翻译、弹幕与画中画，详见 [iOS / iPadOS 客户端指南](https://osm.55565576.xyz/zh/guide/ios-client.html)（[未签名 `.ipa` 发行页](https://github.com/hbq0405/osm-ios/releases/latest)）。
   - **Android TV 客户端**：原生遥控器大屏体验、音轨/字幕/弹幕与原盘播放，详见 [Android TV 客户端指南](https://osm.55565576.xyz/zh/guide/tv-client.html)（[APK 发行页](https://github.com/hbq0405/etkn-tv/releases/latest)）。
 - **照片库与本地 AI 整理**：本地离线人脸识别、地理定位与智能位置补全、中文语义搜索、幻灯片实时调色美化（联动音乐库 BGM）以及电脑浏览器 WebGPU AI 画质修复，详见 [照片库与 AI 整理](https://osm.55565576.xyz/zh/guide/photos.html)。
@@ -37,7 +38,7 @@
 
 反馈 Bug 时请提供：
 - OSM 版本号与运行方式（Docker / 宿主机系统）
-- 客户端类型（Web / iOS / Android TV / 第三方）与复现步骤
+- 客户端类型（Web / Android 手机平板 / iOS / Android TV / 第三方）与复现步骤
 - 脱敏后的相关任务日志或错误信息（**切勿附带 Cookie、密码、Token、API Key、带认证直链或数据库备份**）
 
 ## 说明
