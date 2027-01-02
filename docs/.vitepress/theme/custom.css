@@ -84,7 +84,11 @@
 .journey-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .journey-card { display: flex; flex-direction: column; padding: 23px; border: 1px solid var(--wiki-border); border-radius: 13px; background: var(--wiki-panel); transition: border-color .2s, transform .2s; }
 .journey-card:hover, .highlight-card:hover { border-color: var(--wiki-accent); transform: translateY(-3px); }
+.journey-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 20px; }
+.journey-card-head .card-number { margin-bottom: 0; }
 .card-number { font-family: monospace; font-size: 13px; color: var(--wiki-accent); margin-bottom: 20px; }
+.guide-demo-tag { display: inline-flex; align-items: center; padding: 1px 7px; border-radius: 999px; border: 1px solid rgba(112, 113, 194, .32); background: var(--vp-c-brand-soft); color: var(--wiki-accent); font-size: 10px; font-weight: 600; line-height: 1.45; letter-spacing: .2px; white-space: nowrap; flex-shrink: 0; }
+.directory-item-title { display: inline-flex; align-items: center; gap: 7px; min-width: 0; flex-wrap: wrap; }
 .journey-card h3, .journey-card h2 { font-size: 16px; font-weight: 600; margin: 0 0 10px; line-height: 1.5; }
 .journey-card p { font-size: 12px; color: var(--wiki-muted); line-height: 1.9; margin-bottom: 24px; }
 .card-link { color: var(--wiki-accent); font-size: 11px; display: flex; justify-content: space-between; margin-top: auto; }
@@ -174,7 +178,9 @@
   .section-heading > p, .section-heading > a { display: block; margin-top: 13px; }
   .journey-grid, .highlight-grid { grid-template-columns: 1fr; }
   .journey-card { padding: 23px; }
-  .journey-card .card-number { margin-bottom: 13px; }
+  .journey-card .journey-card-head { margin-bottom: 13px; }
+  .journey-card .journey-card-head .card-number { margin-bottom: 0; }
+  .journey-card > .card-number { margin-bottom: 13px; }
   .journey-card p { margin-bottom: 17px; }
   .highlight-card { min-height: auto; padding: 25px; }
   .highlight-featured { padding: 22px 18px; }

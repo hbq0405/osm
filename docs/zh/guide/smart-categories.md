@@ -9,6 +9,8 @@ description: 零基础 3 分钟搞定 OSM 智能分类：3 套官方内置模板
 
 如果你是第一次使用 OSM，不用自己一条条手搓复杂规则——直接套用官方内置模板，点一下顶部对齐目录树，**3 分钟就能跑通**。
 
+<OsmDemoFlow id="smart-categories" />
+
 ::: tip 不想自己研究规则？也可以交给 AI 助手
 前往 **Web 控制台 → 设置中心 → AI 接入与一键迁移**，复制预设提示词 **「新手基础配置向导」**，用大白话告诉外部 AI 助手（Cindy / Claude Code / Cursor / OpenClaw / Codex）你想要的分类习惯，AI 会先预演差异、等你确认后再写入，详见 [AI 接入与一键迁移（MCP / Agent）](/zh/guide/ai-agent-mcp)。
 :::

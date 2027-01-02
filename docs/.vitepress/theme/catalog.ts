@@ -1,10 +1,10 @@
 export const categories = [
   { title: '开始使用', note: '从部署、升级到第一部影片', items: [
-    ['快速开始', 'quick-start', '安装 新手 首次 本地 云盘 OSM'],
+    ['快速开始', 'quick-start', '安装 新手 首次 本地 云盘 OSM 交互动画 演示'],
     ['Docker 部署与升级', 'docker', 'Compose NAS Unraid 升级 ETKN 迁移 端口 8097'],
-    ['首次配置', 'first-run', '登录 管理员 115 TMDb 授权 恢复'],
-    ['智能分类', 'smart-categories', '智能分类 分类规则 默认模板 原始语言 原语言 华语片 日韩片 欧美片 国漫 日番 动漫 纪录片 综艺 追剧中 主分类 目录树 CID 对齐'],
-    ['洗版功能', 'washing', '洗版 优先级 阶梯 默认模板 4K 1080p 杜比 HDR 省空间 原产国豁免 中文字幕 外文字幕 排除规则 规则测试器 多版本槽位 硬字幕 纯净版 锁版 官站 来源站'],
+    ['首次配置', 'first-run', '登录 管理员 115 TMDb 授权 恢复 交互动画 演示'],
+    ['智能分类', 'smart-categories', '智能分类 分类规则 默认模板 原始语言 原语言 华语片 日韩片 欧美片 国漫 日番 动漫 纪录片 综艺 追剧中 主分类 目录树 CID 对齐 交互动画 演示'],
+    ['洗版功能', 'washing', '洗版 优先级 阶梯 默认模板 4K 1080p 杜比 HDR 省空间 原产国豁免 中文字幕 外文字幕 排除规则 规则测试器 多版本槽位 硬字幕 纯净版 锁版 官站 来源站 交互动画 演示'],
     ['配置项总览', 'config', '基础设置 网络 AI 数据源 Trakt']
   ] },
   { title: '观看与聆听', note: '网页、安卓、苹果、电视、音乐、照片与同步', items: [
@@ -21,18 +21,18 @@ export const categories = [
     ['Trakt 同步与推荐', 'trakt', 'Trakt 授权 OAuth Scrobble 播放同步 历史导入 双向全量 推荐 待订阅']
   ] },
   { title: '资源与订阅', note: '找到想看，持续追更', items: [
-    ['共享资源中心', 'shared-resource', '秒传 转存 一致版 共享池 定向推送 求资源 O币 音乐 MV'],
+    ['共享资源中心', 'shared-resource', '秒传 转存 一致版 共享池 定向推送 求资源 O币 按体积计价 预算护栏 音乐 MV 交互动画 演示'],
     ['内置 PT 资源', 'pt', 'PT CookieCloud RSS qBittorrent Transmission 下载器 入库 辅种 IYUU 养站 路径映射 MoviePilot MP 迁移'],
-    ['订阅中心', 'subscribe-assistant', '榜单 需求 来源 订阅助手 洗版 超时 Trakt 推荐'],
+    ['订阅中心', 'subscribe-assistant', '榜单 需求 来源 订阅助手 新建默认规则 跟随全局 2160p 洗版 超时 Trakt 推荐 交互动画 演示'],
     ['智能追剧', 'watchlist', '缺集 完结 片头 片尾'],
     ['演员订阅', 'actor-subscriptions', '人物 参演 作品'],
     ['115 网盘与整理', 'p115', '授权 Cookie OpenAPI STRM 分享入库 目录树 智能分类']
   ] },
   { title: '管理媒体库', note: '有序归档，轻松查找', items: [
-    ['媒体库、分组与分面', 'media-management', '原生 分组 封面 题材 年份 演员 编辑 BIF 缩略图 缺图'],
+    ['媒体库、分组与分面', 'media-management', '原生 分组 封面 题材 年份 演员 编辑 演职员 锁定 BIF 缩略图 缺图 交互动画 演示'],
     ['虚拟媒体库', 'custom-collections', '榜单 规则 推荐 指定路径 家庭视频'],
     ['封面与增强功能', 'enhancements', '生成 上传 自动打标 去重 分享入库'],
-    ['整理记录', 'organize-records', '纠错 重组 识别 未识别']
+    ['整理记录', 'organize-records', '纠错 重组 识别 未识别 TMDb ID 交互动画 演示']
   ] },
   { title: '自动化与维护', note: '让日常流程自己运转', items: [
     ['AI 接入与一键迁移（MCP）', 'ai-agent-mcp', 'AI Agent MCP Token 新手基础配置向导 setup_osm_wizard 整理规则 洗版 智能分类 一键迁移 MoviePilot Emby 排障 运维 审计 Cindy Claude Cursor OpenClaw Codex Issue'],
@@ -53,5 +53,18 @@ export const journeys = [
   { number: '03', title: '让片库自动更新', text: '接入内置 PT、共享池、订阅追更与 Trakt 推荐，再交给任务中心。', link: 'subscribe-assistant', label: '配置自动追更' },
   { number: '04', title: '我遇到了问题', text: '连接、升级、入库、播放或 Trakt 同步，按现象逐步排查。', link: '../faq/troubleshooting', label: '查看排查指南' }
 ]
+
+export const demoGuideSlugs = new Set([
+  'quick-start',
+  'first-run',
+  'smart-categories',
+  'washing',
+  'subscribe-assistant',
+  'shared-resource',
+  'media-management',
+  'organize-records'
+])
+
+export const hasDemoGuide = (slug: string) => demoGuideSlugs.has(slug)
 
 export const guideLink = (slug: string) => (slug.startsWith('../') ? '/zh/' + slug.slice(3) : '/zh/guide/' + slug) + '.html'

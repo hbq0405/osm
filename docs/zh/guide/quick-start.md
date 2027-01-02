@@ -6,6 +6,8 @@
 OneStop Media（OSM）软件一站式全功能永久免费使用，无 Plus/Pro 捐赠门槛、无授权卡密限制，部署完成即可开箱体验全部核心能力。
 :::
 
+<OsmDemoFlow id="first-run" />
+
 ## 1. 准备并启动（或从 ETKN 升级）
 
 准备 Docker / Docker Compose、可持久化的配置与媒体目录。默认部署带 PostgreSQL，不需要另装 Emby。
