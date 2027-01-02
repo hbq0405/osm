@@ -1,7 +1,6 @@
 import DefaultTheme from 'vitepress/theme'
 import WikiHome from './WikiHome.vue'
 import GuideHub from './GuideHub.vue'
-import OsmDemoFlow from './OsmDemoFlow.vue'
 import './custom.css'
 
 export default {
@@ -9,6 +8,5 @@ export default {
   enhanceApp({ app }) {
     app.component('WikiHome', WikiHome)
     app.component('GuideHub', GuideHub)
-    app.component('OsmDemoFlow', OsmDemoFlow)
   }
 }

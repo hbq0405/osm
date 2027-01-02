@@ -1,6 +1,6 @@
 <script setup>
 import { withBase } from 'vitepress'
-import { journeys, guideLink, hasDemoGuide } from './catalog'
+import { journeys, guideLink } from './catalog'
 const highlights = [
   ['01 / WEB', '打开浏览器，就在影院', '海报墙、续播、文件夹连播、内网缓存转码与多版本选择，电脑和手机都能看。', 'web-client'],
   ['02 / ANDROID', '原生安卓端，免费直装 APK', 'Android 8.0+ 手机平板原生适配，Media3 硬解、libass 特效字幕、AI 翻译、弹幕、音乐与照片全支持（无需自签）。', 'android-client'],
@@ -58,9 +58,9 @@ const highlights = [
       </div>
     </section>
     <section class="home-section journey-section" aria-labelledby="journey-title">
-      <div class="section-heading"><div><p class="eyebrow">从你的目标出发</p><h2 id="journey-title">你想先完成什么？</h2></div><p>不用从头读完整本文档。<br />高频核心教程支持交互动画步骤演示，选一条路线点开即看。</p></div>
+      <div class="section-heading"><div><p class="eyebrow">从你的目标出发</p><h2 id="journey-title">你想先完成什么？</h2></div><p>不用从头读完整本文档。<br />选一条最接近你的路线。</p></div>
       <div class="journey-grid">
-        <a v-for="item in journeys" :key="item.number" class="journey-card" :href="withBase(guideLink(item.link))"><div class="journey-card-head"><span class="card-number">{{ item.number }}</span><span v-if="hasDemoGuide(item.link)" class="guide-demo-tag">交互动画</span></div><h3>{{ item.title }}</h3><p>{{ item.text }}</p><span class="card-link">{{ item.label }} <span aria-hidden="true">↗</span></span></a>
+        <a v-for="item in journeys" :key="item.number" class="journey-card" :href="withBase(guideLink(item.link))"><span class="card-number">{{ item.number }}</span><h3>{{ item.title }}</h3><p>{{ item.text }}</p><span class="card-link">{{ item.label }} <span aria-hidden="true">↗</span></span></a>
       </div>
     </section>
     <section class="home-section" aria-labelledby="features-title">
